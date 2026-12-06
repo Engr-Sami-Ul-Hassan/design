@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpsFlow | Modern DevOps & CI/CD Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">&lt;Ops<span>Flow</span>/&gt;</a>
+      <nav class="nav-links">
+        <a href="#pipeline">Pipeline</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#metrics">Metrics</a>
+        <a href="#deploy">Deploy</a>
+      </nav>
+      <a href="#deploy" class="status-pill"><span class="dot"></span> Systems Operational</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tag">CI/CD • Kubernetes • Cloud Automation</span>
+        <h1>Ship Code Faster with Zero-Downtime Pipelines</h1>
+        <p>
+          Automate build, testing, containerization, and multi-cloud deployment
+          straight from your Git push.
+        </p>
+        <div class="hero-buttons">
+          <a href="#pipeline" class="btn-primary">Explore Pipeline</a>
+          <a href="#stack" class="btn-outline">View Stack</a>
+        </div>
+      </div>
+
+      <!-- Terminal Mockup -->
+      <div class="terminal-box">
+        <div class="terminal-header">
+          <span class="circle red"></span>
+          <span class="circle yellow"></span>
+          <span class="circle green"></span>
+          <span class="term-title">deploy-prod.sh</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> git push origin main</p>
+          <p class="muted">[1/4] Triggering GitHub Actions workflow...</p>
+          <p class="muted">[2/4] Running unit & security tests... <span class="ok">PASS</span></p>
+          <p class="muted">[3/4] Building Docker image (v2.4.0)... <span class="ok">DONE</span></p>
+          <p class="muted">[4/4] Rolling out to Kubernetes cluster...</p>
+          <p class="success">✔ Deployment live at https://app.opsflow.io (14.2s)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CI/CD Pipeline Stages -->
+  <section id="pipeline" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Automated CI/CD Lifecycle</h2>
+        <p>Every commit passes through four automated quality gates</p>
+      </div>
+
+      <div class="pipeline-grid">
+        <div class="stage-card">
+          <span class="step">01</span>
+          <h3>Source & Commit</h3>
+          <p>Push code to GitHub branches with automated pull-request checks and linting.</p>
+        </div>
+        <div class="stage-card">
+          <span class="step">02</span>
+          <h3>Build & Test</h3>
+          <p>Isolated runners compile assets and execute automated test suites in seconds.</p>
+        </div>
+        <div class="stage-card">
+          <span class="step">03</span>
+          <h3>Containerize</h3>
+          <p>Package microservices into lightweight Docker images pushed to private registries.</p>
+        </div>
+        <div class="stage-card">
+          <span class="step">04</span>
+          <h3>Deploy & Monitor</h3>
+          <p>Zero-downtime blue/green rollouts with real-time logs and auto-scaling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DevOps Stack -->
+  <section id="stack" class="section alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>Core DevOps Stack</h2>
+        <p>Production-tested tools for modern cloud infrastructure</p>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-item">
+          <h3>Git & GitHub Actions</h3>
+          <p>Version control and event-driven CI/CD automation workflows.</p>
+        </div>
+        <div class="stack-item">
+          <h3>Docker & Kubernetes</h3>
+          <p>Consistent container environments and self-healing orchestration.</p>
+        </div>
+        <div class="stack-item">
+          <h3>Terraform (IaC)</h3>
+          <p>Declarative infrastructure as code for repeatable cloud provisioning.</p>
+        </div>
+        <div class="stack-item">
+          <h3>Linux & Nginx</h3>
+          <p>Hardened server administration, reverse proxy, and SSL termination.</p>
+        </div>
+        <div class="stack-item">
+          <h3>Microsoft Azure & AWS</h3>
+          <p>Scalable compute, managed databases, and global CDN edge delivery.</p>
+        </div>
+        <div class="stack-item">
+          <h3>Prometheus & Grafana</h3>
+          <p>Real-time telemetry, uptime alerts, and container resource dashboards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics Strip -->
+  <section id="metrics" class="metrics">
+    <div class="container metrics-grid">
+      <div>
+        <h3>99.98%</h3>
+        <p>Cluster Uptime SLA</p>
+      </div>
+      <div>
+        <h3>&lt; 25s</h3>
+        <p>Average Build Time</p>
+      </div>
+      <div>
+        <h3>Zero</h3>
+        <p>Downtime Rollbacks</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="deploy" class="footer">
+    <div class="container footer-content">
+      <a href="#" class="logo">&lt;Ops<span>Flow</span>/&gt;</a>
+      <p>Built by Sami Ul Hassan • DevOps & Cloud Engineering Practice</p>
+    </div>
+  </footer>
+</body>
+</html>
